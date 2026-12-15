@@ -194,6 +194,8 @@ document.addEventListener("DOMContentLoaded", function () {
         { pt: "Mambo",                  en: "Mambo" },
         { pt: "Cuidado com o Pentagóno",en: "Watch out for the Pentagóno" },
         { pt: "Ogugaga eu sou o Messias!", en: "Ogugaga I am the Messiah!" },
+        { pt: "Qual é a tua tribo?", en: "Wat is yor tribe?" },
+        { pt: "Quem instalou o Xerex?", en: "Who downloaded Xerex?" },
         { pt: "Pobre :(",  en: "Poor :(" }
     ];
 
@@ -584,7 +586,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { title: "Hello Neighbor", img: "games/helloneighbor.png", platinum: true },
             { title: "Hello Neighbor 2", img: "games/helloneighbor2.png" },
             { title: "FarCry 5", img: "games/farcry5.png" },
-            { title: "FarCry 6", img: "games/farcry6.png" },
+            { title: "FarCry 6", img: "games/farcry6.png", platinum: true },
             { title: "Super Chicken Jumper", img: "games/superchickenjumper.png" },
             { title: "Exit 8", img: "games/exit8.png", platinum: true },
             { title: "Iron Lung", img: "games/ironlung.png" },
